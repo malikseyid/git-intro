@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Change from main
+=======
+Change from feature branch
+>>>>>>> 1d828215c5487e28347535c666c6ddffc921c78a
